@@ -1,0 +1,14 @@
+{
+  "name": "task-management-system",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint src tests",
+    "test": "node --test",
+    "build": "mkdir -p dist && cp index.html src/tasks.js dist/"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "@eslint/js": "^9.0.0"
+  }
+}
